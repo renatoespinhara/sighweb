@@ -40,6 +40,7 @@ figma.connect(
       }),
       color: figma.enum('Color', {
         Primary: 'primary',
+        Negative: 'negative',
       }),
       rounded: figma.enum('Rounded', {
         On: true,

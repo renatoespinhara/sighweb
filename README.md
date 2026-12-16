@@ -25,7 +25,7 @@ components/
 
 | Componente | Props mapeadas | Pendências |
 |---|---|---|
-| QButton | style, size, state, color, rounded, elevated, label, startIcon, endIcon | — |
+| QButton | style, size, state, color (Primary/Negative), rounded, elevated, label, startIcon, endIcon | — |
 | QIconButton | style, size, state, color, round, elevated | — |
 | QButtonGroup | style, size, color, rounded, thirdButton, fourthButton, fifthButton | — |
 | QBtnDropdown | split, style, size, opened, state, color, rounded, elevated, label, icon | `slot` (INSTANCE_SWAP) |

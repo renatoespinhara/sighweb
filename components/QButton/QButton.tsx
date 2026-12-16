@@ -16,7 +16,7 @@ export interface QButtonProps {
   style?: 'fill' | 'outline' | 'flat';
   size?: 'xs' | 'sm' | 'md' | 'lg' | 'xl';
   state?: 'default' | 'hover' | 'disabled' | 'loading' | 'focus';
-  color?: 'primary';
+  color?: 'primary' | 'negative';
   rounded?: boolean;
   elevated?: boolean;
   label?: string;
